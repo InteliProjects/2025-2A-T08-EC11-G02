@@ -1,0 +1,7 @@
+pandas
+numpy
+geopy
+scikit-learn
+hmmlearn
+tensorflow
+tqdm

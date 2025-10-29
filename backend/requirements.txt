@@ -1,0 +1,5 @@
+sanic==23.12.1
+numpy==1.24.3
+tensorflow==2.15.0
+pydantic==2.5.3
+python-dotenv==1.0.0

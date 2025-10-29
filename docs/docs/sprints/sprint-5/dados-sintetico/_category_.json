@@ -1,0 +1,8 @@
+{
+  "label": "Dados Sintetico",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Desenvolvimento do modulo de dados sintéticos"
+  }
+}
